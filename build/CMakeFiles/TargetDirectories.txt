@@ -1,3 +1,0 @@
-/root/model_deploy/wheatDiseaseClassify/build/CMakeFiles/sample.dir
-/root/model_deploy/wheatDiseaseClassify/build/CMakeFiles/edit_cache.dir
-/root/model_deploy/wheatDiseaseClassify/build/CMakeFiles/rebuild_cache.dir
